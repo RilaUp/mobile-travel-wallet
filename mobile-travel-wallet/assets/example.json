@@ -1,0 +1,190 @@
+{
+  "title": "Fictional Travel Wallet Demo",
+  "navigation": [
+    {
+      "label": "HOME",
+      "target": "home"
+    },
+    {
+      "label": "PROOF",
+      "target": "proof"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "eyebrow": "Fictional demo / June 1-2, 2030",
+      "title": "Your trip, ready to go.",
+      "blocks": [
+        {
+          "type": "field",
+          "label": "Traveler",
+          "value": "Example Traveler"
+        },
+        {
+          "type": "field",
+          "label": "Route",
+          "value": "London / Berlin\nA sample journey, not a real booking."
+        },
+        {
+          "type": "link",
+          "text": "June 1 / Flight and arrival",
+          "target": "day1"
+        },
+        {
+          "type": "link",
+          "text": "Hotel address and contact",
+          "target": "hotel"
+        },
+        {
+          "type": "link",
+          "text": "Booking evidence and open items",
+          "target": "proof"
+        },
+        {
+          "type": "heading",
+          "text": "Everything in one place"
+        },
+        {
+          "type": "text",
+          "text": "Your daily plan, transport details, hotel contacts and original booking evidence. Tap a button to find the right information."
+        },
+        {
+          "type": "note",
+          "text": "This public demo uses fictional travel details. No valid ticket, personal booking or scannable travel credential is included."
+        }
+      ]
+    },
+    {
+      "id": "day1",
+      "eyebrow": "June 1, 2030 / fictional service",
+      "title": "London to Berlin",
+      "blocks": [
+        {
+          "type": "field",
+          "label": "Departure / arrival",
+          "value": "09:00 London Heathrow (LHR), Terminal 2\n12:00 Berlin Brandenburg (BER), Terminal 1\nFictional local-time schedule"
+        },
+        {
+          "type": "field",
+          "label": "Flight / traveler",
+          "value": "EX100 / Example Traveler\nDemonstration only; no actual booking"
+        },
+        {
+          "type": "field",
+          "label": "Seat / gate / baggage",
+          "value": "Not stated in supplied documents"
+        },
+        {
+          "type": "link",
+          "text": "Map: Heathrow Terminal 2",
+          "url": "https://www.google.com/maps/search/?api=1&query=London%20Heathrow%20Airport%20Terminal%202"
+        },
+        {
+          "type": "link",
+          "text": "Map: Berlin Airport Terminal 1",
+          "url": "https://www.google.com/maps/search/?api=1&query=Berlin%20Brandenburg%20Airport%20Terminal%201"
+        },
+        {
+          "type": "heading",
+          "text": "Tonight / Example House"
+        },
+        {
+          "type": "note",
+          "text": "Fictional hotel stay: June 1-2. Airport-to-hotel transfer is not documented. See the contact card for how a real hotel booking would be presented."
+        },
+        {
+          "type": "link",
+          "text": "Open hotel contact card",
+          "target": "hotel"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "eyebrow": "Accommodation / fictional example",
+      "title": "Example House",
+      "blocks": [
+        {
+          "type": "field",
+          "label": "Stay",
+          "value": "June 1-2, 2030 / 1 night"
+        },
+        {
+          "type": "field",
+          "label": "Check-in / check-out",
+          "value": "From 15:00 / before 11:00\nDemonstration values only"
+        },
+        {
+          "type": "field",
+          "label": "Guest / reference",
+          "value": "Example Traveler / DEMO-NOT-VALID"
+        },
+        {
+          "type": "field",
+          "label": "Room / meals",
+          "value": "Double Room / breakfast\nFictional example; not booked"
+        },
+        {
+          "type": "field",
+          "label": "Address",
+          "value": "No real hotel address supplied.\nAdd an exact address from the original voucher."
+        },
+        {
+          "type": "link",
+          "text": "Demo telephone: +1 202 555 0100",
+          "url": "tel:+12025550100"
+        },
+        {
+          "type": "note",
+          "text": "The number above is a fictional demonstration number, not a hotel contact. A real wallet uses the telephone and map address from your booking."
+        },
+        {
+          "type": "link",
+          "text": "Open booking evidence",
+          "target": "proof"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "eyebrow": "Fictional demo / no booking evidence",
+      "title": "What still needs a document",
+      "blocks": [
+        {
+          "type": "field",
+          "label": "Flight confirmation",
+          "value": "No original supplied. EX100 is fictional."
+        },
+        {
+          "type": "field",
+          "label": "Hotel confirmation",
+          "value": "No original supplied. Example House is fictional."
+        },
+        {
+          "type": "field",
+          "label": "Ticket codes / boarding passes",
+          "value": "None supplied. No valid code has been generated."
+        },
+        {
+          "type": "field",
+          "label": "Transfers / seats",
+          "value": "No supporting documents supplied."
+        },
+        {
+          "type": "heading",
+          "text": "For your real trip"
+        },
+        {
+          "type": "text",
+          "text": "Give the agent your actual confirmations. The wallet will link to selected original pages, preserve any original ticket codes, and distinguish missing evidence from confirmed unbooked items."
+        },
+        {
+          "type": "note",
+          "text": "This demo is a product preview. It is not proof of a booking and must not be presented as a travel document."
+        }
+      ]
+    }
+  ],
+  "originals": []
+}
