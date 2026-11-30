@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Travel Wallet"
+  short_description: "Turn bookings into a phone-ready travel PDF"
+  default_prompt: "Use $mobile-travel-wallet to turn my booking documents into a mobile PDF with daily plans, map links, original ticket codes, and travel evidence."
