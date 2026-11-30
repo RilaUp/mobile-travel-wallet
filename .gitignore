@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+private/
+output/
+input/
+wallet.json
+validation.json
+
+# Explicitly allow only the public fictional demo artifacts.
+!docs/demo-preview.png
+!docs/Example_Travel_Wallet.pdf
