@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a reproducible problem using synthetic data only.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach real tickets, valid codes, passport details or personal booking information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the expected and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction
+      description: Include fictional input and steps; omit private documents.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: macOS version, Swift version, PDF viewer
+    validations:
+      required: true

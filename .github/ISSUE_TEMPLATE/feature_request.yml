@@ -1,0 +1,18 @@
+name: Feature request
+description: Describe a travel-document problem the project could solve.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: User scenario
+      description: What is hard today, and for whom? Use fictional details only.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome and tradeoffs
+      description: Explain what good behavior looks like and any constraints.
+    validations:
+      required: true
