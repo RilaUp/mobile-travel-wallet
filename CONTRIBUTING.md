@@ -8,7 +8,7 @@ Help make travel documents easier to use without weakening their accuracy or exp
 2. Fork the repository and make a focused branch.
 3. Read the skill and its input-format reference before changing renderer behavior.
 4. Use fictional data or synthetic fixtures. Never submit real booking files or valid ticket codes, even for a bug report.
-5. On macOS, run `python3 tests/test_build.py` and render the example. Inspect affected pages at phone scale.
+5. On macOS, run `python3 tests/test_editorial.py` and render the example. Inspect affected pages at phone scale.
 6. Open a pull request describing the behavior, validation and remaining limitations.
 
 The included renderer requires macOS and Swift command-line tools. Python's standard library is enough for the test runner. No paid service or real booking is required.
@@ -22,7 +22,7 @@ The included renderer requires macOS and Swift command-line tools. Python's stan
 - Keep dependencies and backend capabilities explicit. Document untested platforms honestly.
 - Add regression coverage when changing behavior that could corrupt a code, lose a link, omit evidence or misidentify a traveler.
 
-Good first contributions include improving the fictional demo, adding synthetic timezone/guest-name edge cases and clarifying confusing instructions. Larger work is listed in `docs/ROADMAP.md`.
+Good first contributions include improving the fictional demo, adding synthetic timezone/guest-name edge cases and clarifying confusing instructions.
 
 ## Pull-request checklist
 

@@ -32,16 +32,16 @@ Use stable PDF bookmarks and visible, localized navigation labels. Contact infor
 
 ## 4. Preserve ticket codes exactly
 
-- Read [references/rendering.md](references/rendering.md) before creating a code page.
+- Read [editorial input and rendering](references/editorial-layout.md) before creating a code page.
 - Copy the original vector region or lossless image with its complete white quiet zone. Identify the actual symbology; use **ticket code** if uncertain. Never redraw a booking reference as a QR code and label it a valid ticket. Never fabricate a missing boarding pass.
 - Tie every crop to the correct original file and page; include the complete source ticket as a fallback. Keep multiple passengers and dates separate.
 - Decode source and output with a compatible decoder if available and compare payloads privately. Otherwise render both at the same scale and compare the barcode pattern, then visually inspect. Do not claim successful live scanning or carrier acceptance from a pixel comparison.
 
 ## 5. Build and validate
 
-Read [editorial input and rendering](references/editorial-layout.md). The older [input format](references/input-format.md) applies to the legacy renderer only.
+Read [editorial input and rendering](references/editorial-layout.md).
 
-On macOS, use the editorial renderer as the default for new wallets; the original renderer remains available for legacy inputs. See [editorial input and rendering](references/editorial-layout.md).
+On macOS, use the editorial renderer:
 
 ```bash
 swift scripts/build_editorial_pdf.swift \
@@ -49,11 +49,11 @@ swift scripts/build_editorial_pdf.swift \
   /absolute/private/new-wallet.pdf /absolute/private/qa/
 ```
 
-Prepare the structured input from the reconciled ledger. Translate authored content before rendering; preserve the source evidence and all confirmed facts. Start from the [synthetic fixtures](assets/editorial-locales/) for format examples only. Keep private evidence, configuration, output and QA outside the skill checkout.
+Prepare the structured input from the reconciled ledger. Translate authored content before rendering; preserve the source evidence and all confirmed facts. Start from the [fictional example](assets/editorial-showcase.json) for structure only. Use an evidence PDF for source pages, or `-` only if no original pages are available. Keep private evidence, configuration, output and QA outside the skill checkout.
 
 On other platforms, use the available PDF/document tools with ReportLab and PyMuPDF or an equivalent renderer. Preserve this skill's evidence, code, navigation and validation requirements; do not try to run AppKit on Windows/Linux. A portable scripted backend is not bundled.
 
-Render every generated page and inspect phone-sized previews. Check content, links, original pages, code preservation, clipping, accents, line wraps and page destinations. Verify actual times, names and references against the sources. Fix and repeat affected checks. Run `python3 tests/test_editorial.py` for editorial or locale changes and `python3 tests/test_build.py` for the legacy renderer.
+Render every generated page and inspect phone-sized previews. Check content, links, original pages, code preservation, clipping, accents, line wraps and page destinations. Verify actual times, names and references against the sources. Fix and repeat affected checks. Run `python3 tests/test_editorial.py` for renderer changes.
 
 Deliver the PDF with its link, the code page number and only material unresolved items. State what was verified and its limits. Save through the environment's durable-file workflow when available; never make a public upload to deliver a private travel wallet.
 

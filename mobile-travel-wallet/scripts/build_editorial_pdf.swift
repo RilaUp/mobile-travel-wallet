@@ -63,7 +63,15 @@ func run()throws {
     let argv=CommandLine.arguments
     try require(argv.count==5,"Usage: renderer SPEC SOURCE_PDF OUTPUT_PDF QA_FOLDER")
     let spec=try JSONDecoder().decode(Wallet.self,from:Data(contentsOf:URL(fileURLWithPath:argv[1])))
-    guard let source=PDFDocument(url:URL(fileURLWithPath:argv[2])) else {throw Failure("Cannot read evidence PDF")}
+    try require(!spec.pages.isEmpty,"At least one authored page is required")
+    let source: PDFDocument?
+    if argv[2]=="-" {
+        try require(spec.originals.isEmpty,"An evidence PDF is required when original pages are requested")
+        source=nil
+    } else {
+        guard let pdf=PDFDocument(url:URL(fileURLWithPath:argv[2])), !pdf.isLocked else {throw Failure("Cannot read evidence PDF")}
+        source=pdf
+    }
     let output=URL(fileURLWithPath:argv[3]),qa=URL(fileURLWithPath:argv[4])
     try require(!FileManager.default.fileExists(atPath:output.path),"Choose a new output file")
     let ids=spec.pages.map(\.id)+spec.originals.map(\.id)
@@ -90,7 +98,7 @@ func run()throws {
     try require(Set(ids).count==ids.count && footer.count==3 && footer.allSatisfy({$0.count==2 && ids.contains($0[1])}),"Duplicate or missing page ID")
     var proof:[String:PDFPage]=[:]
     for rec in spec.originals {
-        guard rec.page>0,let p=source.page(at:rec.page-1) else {throw Failure("Missing evidence: \(rec.id)")}
+        guard rec.page>0,let p=source?.page(at:rec.page-1) else {throw Failure("Missing evidence: \(rec.id)")}
         proof[rec.id]=p
     }
     let W:CGFloat=390,H:CGFloat=844,M:CGFloat=28,maxBody:CGFloat=748

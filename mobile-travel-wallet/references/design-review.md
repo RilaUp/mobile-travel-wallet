@@ -21,9 +21,9 @@ From the repository root on macOS, render into a temporary folder; after visuall
 d=$(mktemp -d)
 swift mobile-travel-wallet/scripts/build_editorial_pdf.swift \
   mobile-travel-wallet/assets/editorial-showcase.json \
-  docs/Example_Travel_Wallet.pdf "$d/Editorial_Travel_Wallet_Sample.pdf" "$d/qa"
+  - "$d/Editorial_Travel_Wallet_Sample.pdf" "$d/qa"
 swift mobile-travel-wallet/scripts/render_editorial_preview.swift \
   "$d/Editorial_Travel_Wallet_Sample.pdf" "$d/editorial-preview.png"
 ```
 
-The older public example is a synthetic seed only; this fixture includes no issuer page or code. The generated PDF and PNG are both safe for a public repository only when produced with the shipped fictional fixture.
+The fictional fixture includes no issuer page or code. The generated PDF and PNG are both safe for a public repository only when produced with the shipped fictional fixture.

@@ -13,5 +13,5 @@ wallet.json
 validation.json
 
 # Explicitly allow only the public fictional demo artifacts.
-!docs/demo-preview.png
-!docs/Example_Travel_Wallet.pdf
+!docs/editorial-preview.png
+!docs/Editorial_Travel_Wallet_Sample.pdf
