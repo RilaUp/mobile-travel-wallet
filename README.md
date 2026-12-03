@@ -4,6 +4,11 @@ English · [简体中文](README.zh-CN.md)
 
 Turn scattered bookings into one phone-friendly PDF: what time to leave, where to go, and what to show.
 
+## Two ways to use the same PDF
+
+1. **At border control.** If an officer asks to see your travel itinerary, show the same PDF on your phone. Start with the journey overview; your accommodation, onward or return travel, and supporting bookings are in the same file if they ask for more.
+2. **At a venue.** Open that day’s itinerary to see your booked tickets in order, from museums and exhibitions to performances. Tap the relevant booking to show the original ticket or its scan code, when the issuer provided one. No need to search through separate emails at each entrance.
+
 [![Three pages from the actual editorial PDF: home, journey overview and a timed day](docs/editorial-preview.png)](docs/Editorial_Travel_Wallet_Sample.pdf)
 
 [Open the sample PDF](docs/Editorial_Travel_Wallet_Sample.pdf) · [Read the Skill](mobile-travel-wallet/SKILL.md)

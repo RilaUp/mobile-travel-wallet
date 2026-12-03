@@ -4,6 +4,11 @@
 
 把分散的机票、火车票、酒店凭证和预约整理成一份手机 PDF。出门时，一眼看到几点走、去哪儿、需要出示什么。
 
+## 同一份 PDF，两种用法
+
+1. **入境时出示行程。** 如果入境工作人员请你出示行程单，直接打开手机里的这份 PDF。先给对方看行程总览；如果还想看住宿、返程或离境安排，以及对应的预订原件，也都在同一份文件里。
+2. **每天到现场出示门票。** 打开当天的行程，博物馆、展览、演出等已订门票按时间列在一起。到哪个入口，就点开哪张原票；有原始票码就直接展示给工作人员，不用在邮件里逐张找。
+
 [![实际 PDF 的封面、行程总览和每日行程预览](docs/editorial-preview.png)](docs/Editorial_Travel_Wallet_Sample.pdf)
 
 [打开示例 PDF](docs/Editorial_Travel_Wallet_Sample.pdf) · [查看 Skill](mobile-travel-wallet/SKILL.md)
