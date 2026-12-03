@@ -1,0 +1,266 @@
+{
+  "locale": "en",
+  "title": "A Weekend by the Atlantic · Fictional Sample",
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ],
+  "originals": [],
+  "pages": [
+    {
+      "id": "home",
+      "label": "PORTUGAL · 3–6 OCTOBER 2030",
+      "title": "A weekend by the Atlantic",
+      "subtitle": "Lisbon / Porto / Lisbon",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "Trains, hotel details and ticket access in one place. Save this wallet to your phone before you leave."
+        },
+        {
+          "kind": "link",
+          "text": "Journey at a glance",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "Tickets and booking evidence",
+          "target": "codes"
+        },
+        {
+          "kind": "link",
+          "text": "Hotel and arrival details",
+          "target": "stay"
+        },
+        {
+          "kind": "heading",
+          "text": "Jump to a day"
+        },
+        {
+          "kind": "daygrid",
+          "items": [
+            {
+              "label": "Oct 3 · Lisbon",
+              "target": "d3"
+            },
+            {
+              "label": "Oct 4 · Porto",
+              "target": "d4"
+            },
+            {
+              "label": "Oct 5 · Porto",
+              "target": "d5"
+            },
+            {
+              "label": "Oct 6 · Lisbon",
+              "target": "d6"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "Fictional itinerary. No real booking or usable ticket."
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "label": "FICTIONAL SAMPLE · TRAVEL SUMMARY",
+      "title": "Journey at a glance",
+      "subtitle": "Traveler: Alex Example",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "Oct 3 · Flight example",
+          "text": "11:20 Lisbon arrival",
+          "detail": "Leave time to reach the hotel before heading out."
+        },
+        {
+          "kind": "row",
+          "label": "Oct 4 · Rail example",
+          "text": "10:05 Lisboa Oriente",
+          "detail": "12:55 Porto Campanhã · local times."
+        },
+        {
+          "kind": "row",
+          "label": "Oct 6 · Rail example",
+          "text": "09:40 Porto Campanhã",
+          "detail": "12:30 Lisboa Oriente · onward departure."
+        },
+        {
+          "kind": "link",
+          "text": "Hotel details and check-in",
+          "target": "stay"
+        },
+        {
+          "kind": "note",
+          "text": "Times and traveler details are illustrative, not booking evidence."
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "label": "FRIDAY · 4 OCTOBER · FICTIONAL",
+      "title": "Lisbon to Porto",
+      "subtitle": "Rail first, then a slow afternoon",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:05",
+          "text": "Depart Lisboa Oriente",
+          "detail": "Arrive early and check the departure board."
+        },
+        {
+          "kind": "row",
+          "label": "12:55",
+          "text": "Arrive Porto Campanhã",
+          "detail": "Leave time to reach your accommodation."
+        },
+        {
+          "kind": "row",
+          "label": "15:00",
+          "text": "Check in",
+          "detail": "A short walk by the river can wait until you’re settled.",
+          "target": "stay"
+        },
+        {
+          "kind": "notice",
+          "text": "If the train runs late, skip the extra stop and go straight to the hotel."
+        },
+        {
+          "kind": "link",
+          "text": "See what you would show at the station",
+          "target": "codes"
+        }
+      ],
+      "role": "day"
+    },
+    {
+      "id": "d3",
+      "label": "THURSDAY · 3 OCTOBER · FICTIONAL",
+      "title": "Arrive in Lisbon",
+      "subtitle": "A light first day",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "11:20",
+          "text": "Arrive at Lisbon Airport",
+          "detail": "The time is part of the sample, not a real flight."
+        },
+        {
+          "kind": "row",
+          "label": "Afternoon",
+          "text": "Settle in",
+          "detail": "Choose a nearby dinner or an easy walk."
+        },
+        {
+          "kind": "link",
+          "text": "Back to the journey overview",
+          "target": "overview"
+        }
+      ],
+      "role": "day"
+    },
+    {
+      "id": "d5",
+      "label": "SATURDAY · 5 OCTOBER · FICTIONAL",
+      "title": "A day in Porto",
+      "subtitle": "Riverfront and neighbourhoods",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "Morning",
+          "text": "Start near the river",
+          "detail": "Set aside time for a longer stop instead of more places."
+        },
+        {
+          "kind": "row",
+          "label": "Afternoon",
+          "text": "Pick one neighbourhood",
+          "detail": "Leave room for coffee or a slower museum visit."
+        },
+        {
+          "kind": "link",
+          "text": "Stay details",
+          "target": "stay"
+        }
+      ],
+      "role": "day"
+    },
+    {
+      "id": "d6",
+      "label": "SUNDAY · 6 OCTOBER · FICTIONAL",
+      "title": "Back to Lisbon",
+      "subtitle": "Keep the rail connection first",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "09:40",
+          "text": "Depart Porto Campanhã",
+          "detail": "Recheck the station display before departure."
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "Arrive at Lisboa Oriente",
+          "detail": "Leave a buffer before your onward connection."
+        },
+        {
+          "kind": "link",
+          "text": "Journey at a glance",
+          "target": "overview"
+        }
+      ],
+      "role": "day"
+    },
+    {
+      "id": "stay",
+      "label": "ACCOMMODATION · FICTIONAL",
+      "title": "Harbour House",
+      "subtitle": "Example property · Porto",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "Oct 4–6",
+          "text": "Two nights",
+          "detail": "Illustrative stay. No address or real contact supplied."
+        },
+        {
+          "kind": "row",
+          "label": "15:00 / 11:00",
+          "text": "Check-in / check-out",
+          "detail": "Leave extra time for luggage and station transfers."
+        },
+        {
+          "kind": "link",
+          "text": "Back to your Porto day",
+          "target": "d4"
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "TICKETS · FICTIONAL SAMPLE",
+      "title": "Ticket access",
+      "subtitle": "No genuine booking or scannable code is included.",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "What a real wallet would show",
+          "text": "Original ticket",
+          "detail": "Use the operator’s original code and complete source evidence."
+        },
+        {
+          "kind": "notice",
+          "text": "For a live or app-only code, use the issuer app. A wallet does not replace a boarding pass."
+        },
+        {
+          "kind": "link",
+          "text": "Back to the journey overview",
+          "target": "overview"
+        }
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@ Proceed with the supported facts; ask only for information that blocks a useful 
 
 ## 3. Design the phone document
 
-Follow the [approved editorial page blueprint](references/editorial-blueprint.md) by default. Build the entire authored portion together: home, journey proof, stays, daily cards, contact details, unresolved checks, proof and scan indexes, and one issuer code per page. A long itinerary or longer translation adds pages rather than squeezing its contents. Keep the source appendix untouched. Use the same components across all authored pages. Never paste old authored pages behind a restyled cover.
+Follow the [approved editorial page blueprint](references/editorial-blueprint.md) by default. Build the entire authored portion together: home, journey proof, stays, daily cards, contact details, unresolved checks, proof and scan indexes, and one issuer code per page. A long itinerary or longer translation adds pages rather than squeezing its contents. Keep the source appendix untouched. Use the same components across all authored pages. Follow the [design review and preview contract](references/design-review.md) before handing off a wallet or publishing a public preview. Never paste old authored pages behind a restyled cover.
 
 Use stable PDF bookmarks and visible, localized navigation labels. Contact information must remain copyable. Use proper Google Maps URL encoding, international `tel:` links, and exact addresses and stations. Map/call support depends on the viewer; external maps require a network.
 

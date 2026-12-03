@@ -13,3 +13,9 @@ jobs:
         run: python3 tests/test_build.py
       - name: Run editorial and localization tests
         run: python3 tests/test_editorial.py
+      - name: Rebuild README preview from the fictional fixture
+        run: |
+          d=$(mktemp -d)
+          swift mobile-travel-wallet/scripts/build_editorial_pdf.swift mobile-travel-wallet/assets/editorial-showcase.json docs/Example_Travel_Wallet.pdf "$d/sample.pdf" "$d/qa"
+          swift mobile-travel-wallet/scripts/render_editorial_preview.swift "$d/sample.pdf" "$d/preview.png"
+          test -s "$d/preview.png"

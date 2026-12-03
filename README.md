@@ -38,11 +38,11 @@ Works for solo trips, couples, family travel and work trips. The same daily-card
 
 ## See the output
 
-![Three pages from the fictional demo: home index, daily journey and hotel contact card](docs/demo-preview.png)
+[![Three real editorial PDF pages from the fictional sample: home, journey overview, and a timed day](docs/editorial-preview.png)](docs/Editorial_Travel_Wallet_Sample.pdf)
 
-[Open the fictional sample PDF](docs/Example_Travel_Wallet.pdf).
+[Open the fictional editorial PDF](docs/Editorial_Travel_Wallet_Sample.pdf) to try its bookmarks and links.
 
-The preview and sample contain **fictional data only**. They demonstrate the actual renderer; they are not real tickets or booking confirmations. The demo has no valid travel barcode. Code preservation is exercised separately with a synthetic, non-ticket test pattern.
+The image above is exported from the same renderer and same fictional PDF linked here. It is not a mock-up, and contains no real bookings or usable ticket codes. See the [design and preview rules](mobile-travel-wallet/references/design-review.md) for the reproduction commands.
 
 ## Why this approach
 
@@ -84,16 +84,16 @@ The default editorial wallet uses the same spacious page system throughout. Run 
 
 ### 3. Try the renderer without personal documents
 
-On macOS with Swift command-line tools:
+On macOS with Swift command-line tools, render the current fictional example:
 
 ```bash
-swift -module-cache-path /tmp/mobile-travel-wallet-swift-cache \
-  mobile-travel-wallet/scripts/build_mobile_pdf.swift \
-  mobile-travel-wallet/assets/example.json \
-  /tmp/Example_Travel_Wallet.pdf
+d=$(mktemp -d)
+swift mobile-travel-wallet/scripts/build_editorial_pdf.swift \
+  mobile-travel-wallet/assets/editorial-showcase.json \
+  docs/Example_Travel_Wallet.pdf "$d/Editorial_Travel_Wallet_Sample.pdf" "$d/qa"
 ```
 
-Use a new output filename if it already exists. The renderer deliberately refuses to overwrite an existing file.
+The renderer refuses to overwrite an existing file. See the [preview contract](mobile-travel-wallet/references/design-review.md) to render the matching README image. The original renderer and older fixture remain available for legacy inputs.
 
 ## How it works
 
