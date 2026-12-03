@@ -11,3 +11,5 @@ jobs:
       - uses: actions/checkout@v7
       - name: Run synthetic renderer tests
         run: python3 tests/test_build.py
+      - name: Run editorial and localization tests
+        run: python3 tests/test_editorial.py

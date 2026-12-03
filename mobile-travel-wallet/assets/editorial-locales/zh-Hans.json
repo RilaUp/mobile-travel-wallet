@@ -1,0 +1,71 @@
+{
+  "locale": "zh-Hans",
+  "title": "把周末装进口袋",
+  "pages": [
+    {
+      "id": "home",
+      "label": "虚构示例",
+      "title": "把周末装进口袋",
+      "subtitle": "示例内容，不是有效票据。",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "一页只做一件事：先看到时间与地点，再读补充说明。"
+        },
+        {
+          "kind": "link",
+          "text": "行程一览",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "票据索引",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "role": "day",
+      "label": "虚构示例",
+      "title": "行程一览",
+      "subtitle": "示例内容，不是有效票据。",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "车站出发",
+          "detail": "示例内容，不是有效票据。"
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "抵达目的地",
+          "detail": "示例内容，不是有效票据。"
+        },
+        {
+          "kind": "notice",
+          "text": "出发前在车站显示屏核对班次与站台。"
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "虚构示例",
+      "title": "票据索引",
+      "subtitle": "示例内容，不是有效票据。",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "一页只做一件事：先看到时间与地点，再读补充说明。"
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ]
+}

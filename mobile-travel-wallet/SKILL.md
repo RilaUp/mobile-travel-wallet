@@ -1,11 +1,11 @@
 ---
 name: mobile-travel-wallet
-description: Turn travel bookings, tickets, vouchers, screenshots, and itineraries into an English mobile-first PDF travel wallet for any traveler. Use for daily schedules, tappable maps and hotel phone numbers, original ticket QR/Aztec/barcodes, transport seats and platforms, accommodation evidence for border checks, and checks for missing or conflicting booking documents. Adapt the same format to event or appointment schedules when requested.
+description: Turn travel bookings, tickets, vouchers, screenshots, and itineraries into a multilingual mobile-first PDF travel wallet for any traveler. Use for daily schedules, tappable maps and hotel phone numbers, original ticket QR/Aztec/barcodes, transport seats and platforms, accommodation evidence for border checks, and checks for missing or conflicting booking documents. Adapt the same format to event or appointment schedules when requested.
 ---
 
 # Mobile Travel Wallet
 
-Create a portable PDF that answers: where do I go, when do I leave, what do I show, and who do I contact? Default to English, local times at each location, portrait phone pages, and offline access to original booking evidence. Follow the user's language and accessibility preferences when provided.
+Create a portable PDF that answers: where do I go, when do I leave, what do I show, and who do I contact? Use the traveler’s requested language or the conversation language when unspecified. Deliver one edition in the requested language by default; produce multiple editions only when the user asks for them. If another language would help at a border desk, offer a short proof overview but do not add or send an extra edition without a request. Preserve local booking times and all issuer original pages. Read [language and layout](references/language.md).
 
 ## 1. Read the source documents
 
@@ -26,18 +26,9 @@ Proceed with the supported facts; ask only for information that blocks a useful 
 
 ## 3. Design the phone document
 
-Use this information order, adapting page count to content:
+Follow the [approved editorial page blueprint](references/editorial-blueprint.md) by default. Build the entire authored portion together: home, journey proof, stays, daily cards, contact details, unresolved checks, proof and scan indexes, and one issuer code per page. A long itinerary or longer translation adds pages rather than squeezing its contents. Keep the source appendix untouched. Use the same components across all authored pages. Never paste old authored pages behind a restyled cover.
 
-1. Home: traveler(s), date range, route, daily links, prominent ticket-code and booking-evidence links.
-2. Travel/accommodation overview: onward travel, hotel nights, addresses, guest names and references; links to originals.
-3. Daily cards: today's route, large times, full calendar dates, terminals/platforms, seat/coach if supplied, hotel address/contact, map/call buttons and relevant warnings.
-4. Dedicated code pages: one large original ticket code per page, clearly tied to the traveler, date, service and original source.
-5. Action list: missing evidence, conflicts, early/late connections and arrival-date reminders.
-6. Appendix: original supporting pages, in English where supplied. Keep original-language tickets unchanged and explain them in English in the daily cards.
-
-Use approximately 390 × 844 pt portrait pages, 16–18 pt body text, 28–32 pt times/titles, 24 pt margins, restrained dark text, white backgrounds and large colored link targets. Use one column and short cards. Paginate instead of squeezing text. These dimensions are a design canvas, not a claim about a particular phone's screen specifications.
-
-Add PDF bookmarks, printed page numbers and visible link labels. Include Home / Codes / Proof navigation where those sections exist. Keep contact details copyable. Use properly encoded Google Maps universal URLs and `tel:` links. The map should resolve the exact hotel address or named airport terminal/station; avoid generic city-center links. Do not invent street addresses or phone numbers. Map/call links depend on viewer/device support; maps require connectivity.
+Use stable PDF bookmarks and visible, localized navigation labels. Contact information must remain copyable. Use proper Google Maps URL encoding, international `tel:` links, and exact addresses and stations. Map/call support depends on the viewer; external maps require a network.
 
 ## 4. Preserve ticket codes exactly
 
@@ -48,20 +39,21 @@ Add PDF bookmarks, printed page numbers and visible link labels. Include Home / 
 
 ## 5. Build and validate
 
-Read [references/rendering.md](references/rendering.md) and [references/input-format.md](references/input-format.md).
+Read [editorial input and rendering](references/editorial-layout.md). The older [input format](references/input-format.md) applies to the legacy renderer only.
 
-On macOS, use the included dependency-free Swift renderer:
+On macOS, use the editorial renderer as the default for new wallets; the original renderer remains available for legacy inputs. See [editorial input and rendering](references/editorial-layout.md).
 
 ```bash
-swift -module-cache-path /tmp/mobile-travel-wallet-swift-cache \
-  scripts/build_mobile_pdf.swift /absolute/private/wallet.json /absolute/private/Travel_Wallet.pdf
+swift scripts/build_editorial_pdf.swift \
+  /absolute/private/wallet.json /absolute/private/evidence.pdf \
+  /absolute/private/new-wallet.pdf /absolute/private/qa/
 ```
 
-Make `wallet.json` from the reconciled ledger; do not ask the traveler to author JSON. Start from `assets/example.json` only as a structure example. Keep all real booking data, generated PDFs and review images outside the skill checkout. The renderer does not perform OCR, book travel, resolve missing information, or verify live service status.
+Prepare the structured input from the reconciled ledger. Translate authored content before rendering; preserve the source evidence and all confirmed facts. Start from the [synthetic fixtures](assets/editorial-locales/) for format examples only. Keep private evidence, configuration, output and QA outside the skill checkout.
 
 On other platforms, use the available PDF/document tools with ReportLab and PyMuPDF or an equivalent renderer. Preserve this skill's evidence, code, navigation and validation requirements; do not try to run AppKit on Windows/Linux. A portable scripted backend is not bundled.
 
-Render every generated page and inspect phone-sized previews. Check content, links, original pages, code preservation, clipping, accents, line wraps and page destinations. Verify actual times, names and references against the sources. Fix and repeat affected checks. Use `python3 tests/test_build.py` from the repository root when changing the bundled renderer.
+Render every generated page and inspect phone-sized previews. Check content, links, original pages, code preservation, clipping, accents, line wraps and page destinations. Verify actual times, names and references against the sources. Fix and repeat affected checks. Run `python3 tests/test_editorial.py` for editorial or locale changes and `python3 tests/test_build.py` for the legacy renderer.
 
 Deliver the PDF with its link, the code page number and only material unresolved items. State what was verified and its limits. Save through the environment's durable-file workflow when available; never make a public upload to deliver a private travel wallet.
 

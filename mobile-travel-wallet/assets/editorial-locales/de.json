@@ -1,0 +1,71 @@
+{
+  "locale": "de",
+  "title": "Ein Wochenende für die Tasche",
+  "pages": [
+    {
+      "id": "home",
+      "label": "FIKTIVES BEISPIEL",
+      "title": "Ein Wochenende für die Tasche",
+      "subtitle": "Fiktiver Reiseplan. Kein gültiges Ticket.",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "Zuerst Uhrzeit und Ort, danach die wichtigsten Hinweise."
+        },
+        {
+          "kind": "link",
+          "text": "Reise auf einen Blick",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "Ticketübersicht",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "role": "day",
+      "label": "FIKTIVES BEISPIEL",
+      "title": "Reise auf einen Blick",
+      "subtitle": "Fiktiver Reiseplan. Kein gültiges Ticket.",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "Abfahrt vom Bahnhof",
+          "detail": "Fiktiver Reiseplan. Kein gültiges Ticket."
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "Ankunft am Ziel",
+          "detail": "Fiktiver Reiseplan. Kein gültiges Ticket."
+        },
+        {
+          "kind": "notice",
+          "text": "Vor der Abfahrt Zug und Gleis auf der Bahnhofsanzeige prüfen."
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "FIKTIVES BEISPIEL",
+      "title": "Ticketübersicht",
+      "subtitle": "Fiktiver Reiseplan. Kein gültiges Ticket.",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "Zuerst Uhrzeit und Ort, danach die wichtigsten Hinweise."
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ]
+}

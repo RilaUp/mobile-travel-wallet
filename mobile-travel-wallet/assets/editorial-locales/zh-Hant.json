@@ -1,0 +1,71 @@
+{
+  "locale": "zh-Hant",
+  "title": "把週末裝進口袋",
+  "pages": [
+    {
+      "id": "home",
+      "label": "虛構範例",
+      "title": "把週末裝進口袋",
+      "subtitle": "範例內容，不是有效票券。",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "一頁只做一件事：先看到時間與地點，再讀補充說明。"
+        },
+        {
+          "kind": "link",
+          "text": "行程一覽",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "票券索引",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "role": "day",
+      "label": "虛構範例",
+      "title": "行程一覽",
+      "subtitle": "範例內容，不是有效票券。",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "車站出發",
+          "detail": "範例內容，不是有效票券。"
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "抵達目的地",
+          "detail": "範例內容，不是有效票券。"
+        },
+        {
+          "kind": "notice",
+          "text": "出發前請在車站顯示器確認班次與月台。"
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "虛構範例",
+      "title": "票券索引",
+      "subtitle": "範例內容，不是有效票券。",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "一頁只做一件事：先看到時間與地點，再讀補充說明。"
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ]
+}

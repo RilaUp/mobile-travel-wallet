@@ -80,6 +80,8 @@ map and call links, original confirmations, and unresolved booking issues.
 
 **You provide documents; the agent prepares the structured input. You do not need to write JSON yourself.**
 
+The default editorial wallet uses the same spacious page system throughout. Run it in the user’s language: English, Simplified or Traditional Chinese, Japanese and German have built-in navigation labels. Other languages use custom labels and optional right-to-left page layout. The skill delivers one language edition by default and makes extra editions only when requested. Original issuer pages stay unchanged. See the [page blueprint](mobile-travel-wallet/references/editorial-blueprint.md) and [localization guide](mobile-travel-wallet/references/language.md).
+
 ### 3. Try the renderer without personal documents
 
 On macOS with Swift command-line tools:

@@ -1,0 +1,71 @@
+{
+  "locale": "en",
+  "title": "A weekend, in your pocket.",
+  "pages": [
+    {
+      "id": "home",
+      "label": "FICTIONAL SAMPLE",
+      "title": "A weekend, in your pocket.",
+      "subtitle": "Fictional dates and places.",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "This sample contains no booking or valid ticket."
+        },
+        {
+          "kind": "link",
+          "text": "Journey at a glance",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "Ticket index",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "role": "day",
+      "label": "FICTIONAL SAMPLE",
+      "title": "Journey at a glance",
+      "subtitle": "Fictional dates and places.",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "Leave by train",
+          "detail": "Fictional dates and places."
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "Arrive in town",
+          "detail": "Fictional dates and places."
+        },
+        {
+          "kind": "notice",
+          "text": "Check the station display before departure."
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "FICTIONAL SAMPLE",
+      "title": "Ticket index",
+      "subtitle": "Fictional dates and places.",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "This sample contains no booking or valid ticket."
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ]
+}

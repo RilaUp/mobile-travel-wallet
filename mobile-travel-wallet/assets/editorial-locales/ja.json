@@ -1,0 +1,71 @@
+{
+  "locale": "ja",
+  "title": "週末をポケットに",
+  "pages": [
+    {
+      "id": "home",
+      "label": "架空のサンプル",
+      "title": "週末をポケットに",
+      "subtitle": "架空の行程です。有効な乗車券ではありません。",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "時刻と場所を先に、補足はその下にまとめます。"
+        },
+        {
+          "kind": "link",
+          "text": "旅程の概要",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "チケット一覧",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "role": "day",
+      "label": "架空のサンプル",
+      "title": "旅程の概要",
+      "subtitle": "架空の行程です。有効な乗車券ではありません。",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "駅を出発",
+          "detail": "架空の行程です。有効な乗車券ではありません。"
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "目的地に到着",
+          "detail": "架空の行程です。有効な乗車券ではありません。"
+        },
+        {
+          "kind": "notice",
+          "text": "出発の前に、駅の表示で列車とホームを確認してください。"
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "架空のサンプル",
+      "title": "チケット一覧",
+      "subtitle": "架空の行程です。有効な乗車券ではありません。",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "時刻と場所を先に、補足はその下にまとめます。"
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footerTargets": [
+    "home",
+    "codes",
+    "overview"
+  ]
+}

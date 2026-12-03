@@ -1,0 +1,78 @@
+{
+  "title": "Sample Travel Wallet",
+  "pages": [
+    {
+      "id": "home",
+      "label": "ILLUSTRATIVE SAMPLE",
+      "title": "A weekend, in your pocket.",
+      "subtitle": "Fictional data • layout test",
+      "blocks": [
+        {
+          "kind": "body",
+          "text": "A short guide to what to do and what evidence to open."
+        },
+        {
+          "kind": "link",
+          "text": "See the journey",
+          "target": "overview"
+        },
+        {
+          "kind": "link",
+          "text": "Check tickets",
+          "target": "codes"
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "label": "DAY ONE",
+      "title": "A city by rail",
+      "subtitle": "Demonstrates the timed-row hierarchy.",
+      "blocks": [
+        {
+          "kind": "row",
+          "label": "10:00",
+          "text": "Departure",
+          "detail": "This time and route are illustrative."
+        },
+        {
+          "kind": "row",
+          "label": "12:30",
+          "text": "Arrival",
+          "detail": "Keep a quiet gap between events."
+        },
+        {
+          "kind": "notice",
+          "text": "Check the departures board before leaving."
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "label": "CODE INDEX",
+      "title": "Ready to scan",
+      "subtitle": "A public example has no valid ticket code.",
+      "blocks": [
+        {
+          "kind": "note",
+          "text": "This sample does not contain private evidence."
+        }
+      ]
+    }
+  ],
+  "originals": [],
+  "footer": [
+    [
+      "HOME",
+      "home"
+    ],
+    [
+      "TICKETS",
+      "codes"
+    ],
+    [
+      "PROOF",
+      "overview"
+    ]
+  ]
+}
